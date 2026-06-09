@@ -70,7 +70,7 @@
 		            <schemaVersion>v2</schemaVersion>
 		            <resourceGroup>my-ig</resourceGroup>
 		            <appName>app</appName>
-		            <pricingTier>F1</pricingTier>
+		            <pricingTier>B1</pricingTier>
 		            <region>South India</region>
 		            <runtime>
 		                <os>Linux</os>
